@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Happy New Year 2026</title>
+  <style>
+    body {
+      margin: 0;
+      height: 100vh;
+      font-family: cursive;
+      color: white;
+      overflow: hidden;
+    }
+
+    /* Background video */
+    video {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      z-index: -2;
+    }
+
+    /* Dark overlay */
+    .overlay {
+      position: fixed;
+      width: 100%;
+      height: 100%;
+      background: rgba(0,0,0,0.45);
+      z-index: -1;
+    }
+
+    /* Main content */
+    .container {
+      display: flex;
+      align-items: center;
+      height: 100%;
+      padding: 40px;
+    }
+
+    /* Left image */
+    .left {
+      flex: 1;
+      text-align: left;
+    }
+
+    .left img {
+      width: 230px;
+      border-radius: 50%;
+      border: 5px solid gold;
+      animation: zoom 2s infinite;
+    }
+
+    @keyframes zoom {
+      0% { transform: scale(1); }
+      50% { transform: scale(1.1); }
+      100% { transform: scale(1); }
+    }
+
+    /* Center text */
+    .center {
+      flex: 2;
+      text-align: center;
+    }
+
+    h1 {
+      font-size: 60px;
+      animation: glow 1s infinite alternate;
+    }
+
+    @keyframes glow {
+      from { color: gold; }
+      to { color: cyan; }
+    }
+
+    h2 {
+      font-size: 28px;
+      margin-top: 15px;
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- Background Video -->
+  <video autoplay muted loop>
+    <source src="celebration.mp4" type="video/mp4">
+  </video>
+
+  <div class="overlay"></div>
+
+  <div class="container">
+    <div class="left">
+      <img src="yourphoto.jpg" alt="My Photo">
+    </div>
+
+    <div class="center">
+      
+      <h2>New Year • New Dreams • New Memories 🎉</h2>
+    </div>
+  </div>
+
+</body>
+</html>
